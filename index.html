@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-g">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Cube Collector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <div id="score">Score: 0</div>
+        <div id="high-score">High Score: 0</div>
+        <button id="restart-btn">Restart</button>
+    </div>
+    <div id="game-over-overlay" class="hidden">
+        <div>
+            <div id="game-over-text">Game Over</div>
+            <button id="try-again-btn">Try Again</button>
+        </div>
+    </div>
+    <canvas id="game-canvas"></canvas>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.167.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.167.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
